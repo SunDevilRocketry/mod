@@ -321,5 +321,32 @@ return NAV_OK;
 } /* _nav_baro_ema */
 
 /**
+ * @brief Applies soft and hard iron correction to magnetometer.
+ * 
+ * @param mag Magnetometer vector m to be corrected.
+ * @param hard_iron_correction Vector b to subtract hard iron effects.
+ * @param soft_iron_correction 3x3 matrix A to correct soft iron effects.
+ * 
+ * \latexonly
+ * \begin{equation} 
+ *   \mathbf{m_c} = A \cdot (\mathbf{\tilde{m}} - \mathbf{b}) 
+ * \end{equation}
+ * \endlatexonly
+ * 
+ * @return Corrected magnetometer vector.
+ */
+VECTOR_3F _nav_apply_mag_correction
+    (
+    VECTOR_3F mag,
+    VECTOR_3F hard_iron_correction,
+    MAT_33F soft_iron_correction
+    )
+{
+VECTOR_3F hard_corrected = math_vector_add( mag, math_vector_scale(hard_iron_correction, -1.0f) );
+return math_mat_vec_mult(soft_iron_correction, hard_corrected);
+
+} /* _nav_apply_mag_correction */
+
+/**
   * END OF FILE
   */

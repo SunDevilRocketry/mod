@@ -66,7 +66,7 @@ typedef struct _VECTOR_3F
     float z;
     } VECTOR_3F;
 
-typedef float MAT33[3][3];
+typedef float MAT_33F[3][3];
 
 /* Macros --------------------------------------------------------------------*/
 
@@ -232,7 +232,7 @@ VECTOR_3F math_vector_scale
 
 VECTOR_3F math_mat_vec_mult
     (
-    MAT33 mat,
+    MAT_33F mat,
     VECTOR_3F vec
     );
 
