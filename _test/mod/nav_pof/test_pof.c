@@ -281,9 +281,9 @@ typedef struct
     float alt_agl;
     float alt_asl;
     bool expect_detected;
-    } coast_test_case;
-float threshold = 0.75f * GRAVITY;
-coast_test_case cases[] =
+    } landing_test_case;
+    
+landing_test_case cases[] =
     {
     /* Normal */
     { "Initializes if buffer is empty",
