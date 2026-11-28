@@ -1,4 +1,4 @@
-<!-- next traceable tag: RQ.MOD.00053 -->
+<!-- next traceable tag: RQ.MOD.00066 -->
 <!-- This req doc is written and updated manually and checked in along with source code -->
 <!-- Desired behaviors are expected to be specified by human engineers. No AI assistance allowed for requirement specification -->
 # SDR "mod" Library Software Requirements Document
@@ -136,4 +136,4 @@ The library shall be able to detect the following phase of flight transitions.
 
     RQ.MOD.00063 - Ascent -> Descent
 
-    RQ<POSTPONED>.MOD.00065 - Descent -> Landed
+    RQ.MOD.00065 - Descent -> Landed
