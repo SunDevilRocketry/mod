@@ -129,6 +129,7 @@ jobs:
           mkdir -p "$output_dir"
           python3 _test/framework/tools/quality_assurance_audit.py \
             "$AUDIT_START..HEAD" \
+            --config library.conf \
             --output "$output_dir/test-readiness-qa-audit.md"
       - name: Promote Test Readiness QA audit
         if: github.event_name == 'workflow_dispatch'
