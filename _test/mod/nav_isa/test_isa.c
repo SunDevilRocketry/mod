@@ -131,7 +131,7 @@ Test Cases
 unit_test tests[] =
 	{
 	{ "ISA: QNH", test_isa_altitudes, "RQ.MOD.00031, RQ.MOD.00052" },
-    { "ISA: QFE", test_isa_qfe, "RQ.MOD.00051" }
+    { "ISA: QFE", test_isa_qfe, "RQ.MOD.00080" }
 	};
 
 /*------------------------------------------------------------------------------
